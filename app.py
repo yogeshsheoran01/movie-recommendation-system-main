@@ -2,7 +2,7 @@
 Movie Recommendation System Using NLP and Python
 ------------------------------------------------
 Developed by:
-  - Yogesh Sheoran
+  - Rohnak Kumar Singh
  
 
 A content-based movie recommender built with Python, Streamlit,
@@ -548,7 +548,7 @@ st.markdown(
     """
     <div class="app-footer">
         Movie Recommendation System Using NLP and Python<br/>
-        Developed with ❤️ by <span class="footer-devs">Yogesh Sheoran</span> 
+        Developed with ❤️ by <span class="footer-devs">Rohnak Kumar Singh</span> 
     </div>
     """,
     unsafe_allow_html=True
