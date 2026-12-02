@@ -371,7 +371,7 @@ with st.sidebar:
     st.markdown("### 👥 Development Team")
     st.markdown(
         """
-        - **Yogesh Sheoran**
+        - **Rohnak Kumar Singh**
         """
     )
 
