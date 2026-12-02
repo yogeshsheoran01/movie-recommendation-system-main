@@ -523,7 +523,7 @@ with tab_about:
         st.markdown("#### 👨‍💻 Developed By")
         st.markdown(
             """
-            - **Yogesh Sheoran*
+            - **Ronak Kumar Singh**
             """
         )
 
